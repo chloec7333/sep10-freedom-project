@@ -2,7 +2,7 @@
 Topic: **Neuroscience**
 
 ## Overview/Introduction/Context
-* Simply put, neuroscience is the study of the nervous system, ranging from how the nervous system develops to its structure and what it does. It covers the whole nervous system, with a primary focus on the brain. Neuroscientists focus on the brain and its impact on behavior and cognitive functions. Technology is essential to neuroscience because it allows scientists to study how the brain and nervous system function. Technologies such as MRI scans, EEGs, artificial intelligence, and brain-computer interfaces help researchers observe brain activity, understand neurological disorders, study memory and behavior, and develop treatments.
+* Simply put, neuroscience is the study of the nervous system, ranging from how the nervous system develops to its structure and what it does. It covers the whole nervous system, with a primary focus on the brain. More specifically, neuroscience is the scientific study of the nervous system, including the brain, spinal cord, and nerve networks—and how it shapes thought, emotion, behavior, and bodily functions. It is a multidisciplinary field that draws on biology, psychology, chemistry, physics, medicine, and computer science. Neuroscientists focus on the brain and its impact on behavior and cognitive functions. Technology is essential to neuroscience because it allows scientists to study how the brain and nervous system function. Technologies such as MRI scans, EEGs, artificial intelligence, and brain-computer interfaces help researchers observe brain activity, understand neurological disorders, study memory and behavior, and develop treatments.
 
 ## Part A: Existing technology
 
@@ -22,7 +22,7 @@ Topic: **Neuroscience**
   * It is good for beginners who want to learn, but not for actual research data.
 
 ##### Hardware
-* **Nueropixels Probes**
+* **Neuropixels Probes**
   * Very small electronic devices that scientists place inside brain tissue to record electrical signals from many brain cells at once.
   * Neuropixels probes take advantage of CMOS technology to pack nearly 1000 electrodes onto a shank thinner than a human hair.
   * What it does :
@@ -55,7 +55,7 @@ Topic: **Neuroscience**
   * Logo: (https://www.google.com/url?sa=t&source=web&rct=j&url=https%3A%2F%2Fbrain-map.org%2F&ved=0CBcQjRxqFwoTCOD-w77S55cDFQAAAAAdAAAAABA-&opi=89978449)
 
 * **3D Slicer**
-* website I found : https://www.neurologylive.com/view/top-10-neurology-apps?slide=5
+* Website I found: https://www.neurologylive.com/view/top-10-neurology-apps?slide=5
   * https://download.slicer.org
   * It is free
   * Open-source medical imaging program used to visualize, process, and analyze medical images, including MRI and CT scans of the brain.
@@ -110,17 +110,24 @@ Topic: **Neuroscience**
    * https://www.scientifica.uk.com/neurowire/best-mobile-apps-for-neuroscientists (Neuronify)
 ## Part B: Possible future technology
 
-* Personalized Brain Learning Simulator
-   * What it does:
-     * A system that creates a digital simulation of an individual's learning processes and uses it to discover how they learn most effectively.
-     * Rather than giving everyone the same learning method, it would develop a personalized model of how someone's brain responds to different kinds of information.
-   * How it would work:
-     * Studies patterns of attention and learning.
-     * Observes which teaching methods help someone understand information.
-     * Builds a computational model of their learning processes.
-     * Simulates different teaching approaches to predict which might be most helpful.
-   * Potential applications:
-     * Personalized education.
-     * Supporting students with learning differences.
-     * Developing more effective teaching methods.
-     * Understanding individual differences in learning.
+* Memory Eraser
+  * A device that allows a person to selectively erase a specific memory on demand
+  * If someone experiences something they don't want to remember, they can use this device to select and pick which parts they want to remove from their memory permanently.
+  * The memory they delete will be kept on an iPad/computer/phone so that they can look back and put it back into their memory if they wish to.
+  * They can delete it permanently if they type in their password or use Face ID
+  * It can also go into specifics, so if they only want to delete a certain part of an event, they can select that part
+ 
+* Habit Customizer
+   * A program that is put into the brain
+   * You can customize and program your brain so that you do good habits on instinct
+   * For example, you can program your brain so that you don't procrastinate doing your work
+   * After you program your brain, you will do things automatically without having to think about it much
+   * It can be good for workers, students, or any individual who wants to change their bad habits into good ones
+ 
+* Emotion Reason
+   * A device that tells the user specific thoughts, memories, or nuanced emotions (e.g., nostalgia, guilt) that they feel.
+   * Example output: "Your beta waves spiked at 2:15 PM, indicating acute stress—this coincided with back-to-back video calls and low sleep recovery."
+   * Scan: When you tap the button, the device reads your brain's electrical signals and hormone levels in two seconds. The device analyzes brainwave frequencies, such as high Beta waves (alertness or anxiety) or Alpha waves (calmness), to classify your current emotional arousal and valence (positive vs. negative), or the user can tell how they feel at that moment.
+   * Connect: It matches that brain activity against your recent memories, sleep, and what’s happening around you/ AI connects the dots between your body's chemistry, your active memories, and your current environment.
+   * Explain: Your phone shows one plain sentence telling you the exact root cause of the emotion/feeling
+     
