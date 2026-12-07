@@ -126,6 +126,7 @@ Topic: **Neuroscience**
    * For example, you can program your brain so that you don't procrastinate doing your work
    * After you program your brain, you will do things automatically without having to think about it much
    * It can be good for workers, students, or any individual who wants to change their bad habits into good ones
+   * If the habit is a persistent one then there might be side effects and it might take a longer time to fully change the habit
  
 * Emotion Reason
    * A device that tells the user specific thoughts, memories, or nuanced emotions (e.g., nostalgia, guilt) that they feel.
