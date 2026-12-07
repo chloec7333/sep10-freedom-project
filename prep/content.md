@@ -110,7 +110,7 @@ Topic: **Neuroscience**
    * https://www.scientifica.uk.com/neurowire/best-mobile-apps-for-neuroscientists (Neuronify)
 ## Part B: Possible future technology
 
-* Memory Eraser
+* MEMORY ERASER
   * A device that allows a person to selectively erase a specific memory on demand
   * If someone experiences something they don't want to remember, they can use this device to select and pick which parts they want to remove from their memory permanently.
   * The memory they delete will be kept on an iPad/computer/phone so that they can look back and put it back into their memory if they wish to.
@@ -119,7 +119,7 @@ Topic: **Neuroscience**
   * There might be side effects like headaches
   * There will not be the option to delete the memory of someone else because people might use it to do evil deeds
  
-* Habit Customizer
+* HABIT CUSTOMIZER
    * A program that is put into the brain with minimal damage
    * Instead of taking a piece of the brain out, the program will change the way neurons and other factors work in our brain
    * You can customize and program your brain so that you do good habits on instinct
@@ -128,7 +128,7 @@ Topic: **Neuroscience**
    * It can be good for workers, students, or any individual who wants to change their bad habits into good ones
    * If the habit is a persistent one then there might be side effects and it might take a longer time to fully change the habit
  
-* Emotion Reason
+* EMOTION REASON
    * A device that tells the user specific thoughts, memories, or nuanced emotions (e.g., nostalgia, guilt) that they feel.
    * How It Might Look Like:
      * Scan: When you tap the button, the device reads your brain's electrical signals and hormone levels in two seconds. The device analyzes brainwave frequencies, such as high Beta waves (alertness or anxiety) or Alpha waves (calmness), to classify your current emotional arousal and valence (positive vs. negative), or the user can tell how they feel at that moment.
