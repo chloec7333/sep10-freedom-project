@@ -76,7 +76,6 @@ Topic: **Neuroscience**
     * Can help locate unusual brain activity.
     * Helps researchers study memory and attention.
     * Helps study real-time language processing, sensory perception, and developmental or psychiatric disorders.
-  * https://www.google.com/url?sa=t&source=web&rct=j&url=https%3A%2F%2Fwww.instituteforhumanneuroscience.org%2Fnews%2Fihn-in-omaha-world-herald&ved=0CBcQjRxqFwoTCPCOgbr475cDFQAAAAAdAAAAABB7&opi=89978449
   * Typically costs between $1 million and $6 million USD to purchase.
   * Multiple manufacturers. Some include MEGIN, Cerca Magnetics, Compumedics Neuroscan, and MAG4Health.
   * Scans must take place inside a magnetically shielded room (MSR) to block out environmental noise from external electrical and magnetic sources.
@@ -105,6 +104,7 @@ Topic: **Neuroscience**
    * Google search: "Neuroscience hardware"
  
 * Links
+   * [MEG machine](https://www.google.com/url?sa=t&source=web&rct=j&url=https%3A%2F%2Fwww.instituteforhumanneuroscience.org%2Fnews%2Fihn-in-omaha-world-herald&ved=0CBcQjRxqFwoTCPCOgbr475cDFQAAAAAdAAAAABB7&opi=89978449)
    * https://brain-map.org/bkp/experiment/hardware
    * https://www.instituteforhumanneuroscience.org/equipment
    * https://www.scientifica.uk.com/neurowire/best-mobile-apps-for-neuroscientists (Neuronify)
