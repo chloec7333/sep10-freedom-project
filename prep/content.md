@@ -129,8 +129,8 @@ Topic: **Neuroscience**
  
 * Emotion Reason
    * A device that tells the user specific thoughts, memories, or nuanced emotions (e.g., nostalgia, guilt) that they feel.
+   * How It Might Look Like:
+     * Scan: When you tap the button, the device reads your brain's electrical signals and hormone levels in two seconds. The device analyzes brainwave frequencies, such as high Beta waves (alertness or anxiety) or Alpha waves (calmness), to classify your current emotional arousal and valence (positive vs. negative), or the user can tell how they feel at that moment.
+     * Connect: It matches that brain activity against your recent memories, sleep, and what’s happening around you/ AI connects the dots between your body's chemistry, your active memories, and your current environment.
+     * Explain: Your phone shows one plain sentence telling you the exact root cause of the emotion/feeling
    * Example output: "Your beta waves spiked at 2:15 PM, indicating acute stress—this coincided with back-to-back video calls and low sleep recovery."
-   * Scan: When you tap the button, the device reads your brain's electrical signals and hormone levels in two seconds. The device analyzes brainwave frequencies, such as high Beta waves (alertness or anxiety) or Alpha waves (calmness), to classify your current emotional arousal and valence (positive vs. negative), or the user can tell how they feel at that moment.
-   * Connect: It matches that brain activity against your recent memories, sleep, and what’s happening around you/ AI connects the dots between your body's chemistry, your active memories, and your current environment.
-   * Explain: Your phone shows one plain sentence telling you the exact root cause of the emotion/feeling
-     
