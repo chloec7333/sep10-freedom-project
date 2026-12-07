@@ -116,9 +116,12 @@ Topic: **Neuroscience**
   * The memory they delete will be kept on an iPad/computer/phone so that they can look back and put it back into their memory if they wish to.
   * They can delete it permanently if they type in their password or use Face ID
   * It can also go into specifics, so if they only want to delete a certain part of an event, they can select that part
+  * There might be side effects like headaches
+  * There will not be the option to delete the memory of someone else because people might use it to do evil deeds
  
 * Habit Customizer
-   * A program that is put into the brain
+   * A program that is put into the brain with minimal damage
+   * Instead of taking a piece of the brain out, the program will change the way neurons and other factors work in our brain
    * You can customize and program your brain so that you do good habits on instinct
    * For example, you can program your brain so that you don't procrastinate doing your work
    * After you program your brain, you will do things automatically without having to think about it much
