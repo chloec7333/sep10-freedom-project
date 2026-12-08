@@ -4,7 +4,7 @@ Topic: **Neuroscience**
 ## Overview/Introduction/Context
 * Simply put, neuroscience is the study of the nervous system, ranging from how the nervous system develops to its structure and what it does. It covers the whole nervous system, with a primary focus on the brain. More specifically, neuroscience is the scientific study of the nervous system, including the brain, spinal cord, and nerve networks—and how it shapes thought, emotion, behavior, and bodily functions. It is a multidisciplinary field that draws on biology, psychology, chemistry, physics, medicine, and computer science. Neuroscientists focus on the brain and its impact on behavior and cognitive functions. Technology is essential to neuroscience because it allows scientists to study how the brain and nervous system function. Technologies such as MRI scans, EEGs, artificial intelligence, and brain-computer interfaces help researchers observe brain activity, understand neurological disorders, study memory and behavior, and develop treatments.
 
-## Part A: Existing technology
+## Existing technology
 
 ### 1. Neurons & Neural Connections
 
@@ -108,7 +108,7 @@ Topic: **Neuroscience**
    * https://brain-map.org/bkp/experiment/hardware
    * https://www.instituteforhumanneuroscience.org/equipment
    * https://www.scientifica.uk.com/neurowire/best-mobile-apps-for-neuroscientists (Neuronify)
-## Part B: Possible future technology
+## Possible Future Technology
 
 * MEMORY ERASER
   * A device that allows a person to selectively erase a specific memory on demand
