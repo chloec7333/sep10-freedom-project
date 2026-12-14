@@ -3,9 +3,12 @@
 
 ### Content: Brainstorm Future Ideas and Finalize Content
 
+
 ### Engineering Design Process
+At this point, I am currently in the stage of brainstorming possible solutions in the engineering design process. In this stage,  
 
 ### Skills
+
 
 [Previous](entry02.md) | [Next](entry04.md)
 
