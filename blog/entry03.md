@@ -11,10 +11,10 @@ At this point, I am currently in the stage of brainstorming possible solutions i
 Some skills I have learned from this assignment are **creativity** and **consideration**.
 
 #### Creativity
-
+This project does not only make people more informed about the application and importance of technology in the field of neuroscience, but also allows me to show my creativity in creating what could be the future. While I was thinking of ideas, I couldn't really think of anything because I was staying within a box and being realistic. This helped me realize that I can come up with ideas even if it wouldn't be made in the future and I should just follow the flow of my creativity. For example, a memory eraser is something that may never be made in the future but it would be cool if it was. I wouldn't say this is my most creative idea since some fictional and fantasy movies and shows use ideas similar to that. I would say my emotion reason
 
 #### Consideration
-
+Even though we can use our imagination and creativity, we still need to consider the impact on the users. 
 
 [Previous](entry02.md) | [Next](entry04.md)
 
