@@ -108,7 +108,7 @@ Topic: **Neuroscience**
    * https://brain-map.org/bkp/experiment/hardware
    * https://www.instituteforhumanneuroscience.org/equipment
    * https://www.scientifica.uk.com/neurowire/best-mobile-apps-for-neuroscientists (Neuronify)
-## Possible Future Technology
+## Possible Future Technologies
 
 * MEMORY ERASER
   * A device that allows a person to selectively erase a specific memory on demand
