@@ -68,6 +68,7 @@ Topic: **Neuroscience**
 
 ##### Hardware
 * **MEG Machine (Magnetoencephalography)**
+  * [img](https://images.squarespace-cdn.com/content/v1/63373694d520dc78835bd098/dae4126c-1777-4d12-97c8-5271679a752c/IHN-MEG-1.jpg)
   * A MEG machine detects tiny magnetic signals produced by electrical activity in the brain.
   * How: When tens of thousands of neurons fire together, they create weak ionic currents that generate measurable magnetic fields outside the head.
   * What it does:
